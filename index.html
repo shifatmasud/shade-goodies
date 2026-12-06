@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Shade Goodies — Curated Supply Grid</title>
+<style>
+  :root {
+    --bg: #f6f6f6;
+    --card-bg: #ffffff;
+    --surface-2: #f2f2f2;
+    --ink: #141414;
+    --gray: #737373;
+    --star: #b99651;
+    --radius: 16px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    padding: 32px 20px 56px;
+    -webkit-font-smoothing: antialiased;
+  }
+  .container {
+    max-width: 1440px;
+    margin: 0 auto;
+  }
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 16px;
+    margin-bottom: 24px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid rgba(20, 20, 20, 0.08);
+  }
+  .header h1 {
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: -0.015em;
+  }
+  .header p {
+    font-size: 13px;
+    color: var(--gray);
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+    gap: 16px;
+  }
+  @media (min-width: 600px) {
+    .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (min-width: 960px) {
+    .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
+  @media (min-width: 1280px) {
+    .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  }
+  .card-wrap {
+    position: relative;
+    height: 410px;
+    border-radius: var(--radius);
+    background: var(--card-bg);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+  .card-link {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    width: 100%;
+    text-decoration: none;
+    color: inherit;
+    padding: 24px 16px 8px;
+    overflow: hidden;
+  }
+  .staff-badge {
+    position: absolute;
+    left: 16px;
+    top: 16px;
+    z-index: 2;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 13px;
+    line-height: 1.2;
+    color: var(--star);
+    font-weight: 400;
+  }
+  .media-box {
+    position: relative;
+    flex: 1;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+  .media-box img {
+    max-width: 100%;
+    max-height: 100%;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .card-wrap:hover .media-box img {
+    transform: scale(1.025);
+  }
+  .card-footer {
+    height: 60px;
+    width: 100%;
+    padding: 0 16px 16px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 16px;
+  }
+  .meta-col {
+    min-width: 0;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+  }
+  .brand-cat {
+    font-size: 13px;
+    line-height: 18px;
+    color: var(--gray);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .product-name {
+    font-size: 14px;
+    line-height: 20px;
+    color: var(--ink);
+    font-weight: 400;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .price {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0.14px;
+    color: var(--ink);
+    font-variant-numeric: tabular-nums;
+    flex-shrink: 0;
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>Shade Goodies</h1>
+      <p>14 curated objects &middot; Live GitHub Pages grid</p>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div>
+  <script>
+    const items = [
+  {
+    "index": 1,
+    "slug": "bullet-pen",
+    "brand": "Fisher Space Pen",
+    "category": "Workspace",
+    "name": "Bullet Pen",
+    "price": "$34",
+    "staff_pick": false,
+    "imgSrc": "https://assets.curated.supply/fisherspacepen_bullet.webp",
+    "url": "https://www.curated.supply/products/bullet-pen"
+  },
+  {
+    "index": 2,
+    "slug": "leather-mag-wallet",
+    "brand": "Nomad",
+    "category": "Carry",
+    "name": "Leather Mag Wallet",
+    "price": "$95",
+    "staff_pick": false,
+    "imgSrc": "https://assets.curated.supply/Nomad_Leather%20Mag%20Wallet.webp",
+    "url": "https://www.curated.supply/products/leather-mag-wallet"
+  },
+  {
+    "index": 3,
+    "slug": "kick-75",
+    "brand": "NuPhy",
+    "category": "Workspace",
+    "name": "Kick75",
+    "price": "$120",
+    "staff_pick": false,
+    "imgSrc": "https://assets.curated.supply/nuphy_kick75.webp",
+    "url": "https://www.curated.supply/products/kick-75"
+  },
+  {
+    "index": 4,
+    "slug": "iphoneduo",
+    "brand": "Apple",
+    "category": "Tech",
+    "name": "iPhone Duo",
+    "price": "$2,000",
+    "staff_pick": true,
+    "imgSrc": "https://assets.curated.supply/apple_iphoneduo.webp",
+    "url": "https://www.curated.supply/products/iphoneduo"
+  },
+  {
+    "index": 5,
+    "slug": "eclipse",
+    "brand": "Loop Earplugs",
+    "category": "Travel",
+    "name": "Eclipse Sleep Mask",
+    "price": "$50",
+    "staff_pick": false,
+    "imgSrc": "https://assets.curated.supply/loopearplugs_eclipse.webp",
+    "url": "https://www.curated.supply/products/eclipse"
+  },
+  {
+    "index": 6,
+    "slug": "sonictoothbrushpro",
+    "brand": "Wondersmile",
+    "category": "Personal",
+    "name": "Sonic Toothbrush Pro",
+    "price": "$75",
+    "staff_pick": false,
+    "imgSrc": "https://assets.curated.supply/wondersmile_sonictoothbrushpro.webp",
+    "url": "https://www.curated.supply/products/sonictoothbrushpro"
+  },
+  {
+    "index": 7,
+    "slug": "a6-memobottle",
+    "brand": "Memobottle",
+    "category": "Carry",
+    "name": "A6 Memobottle",
+    "price": "$31",
+    "staff_pick": false,
+    "imgSrc": "https://assets.curated.supply/memobottle_a6clear.webp",
+    "url": "https://www.curated.supply/products/a6-memobottle"
+  },
+  {
+    "index": 8,
+    "slug": "dualsense-wireless-controller",
+    "brand": "Playstation",
+    "category": "Tech",
+    "name": "DualSense Wireless Controller",
+    "price": "$70",
+    "staff_pick": false,
+    "imgSrc": "https://assets.curated.supply/playstation_dualsenseps5controller.webp",
+    "url": "https://www.curated.supply/products/dualsense-wireless-controller"
+  },
+  {
+    "index": 9,
+    "slug": "mini-plus-handheld-game-console",
+    "brand": "Miyoo",
+    "category": "Tech",
+    "name": "Mini Plus Handheld Game Console",
+    "price": "$55",
+    "staff_pick": false,
+    "imgSrc": "https://assets.curated.supply/miyoo_miniplus.webp",
+    "url": "https://www.curated.supply/products/mini-plus-handheld-game-console"
+  },
+  {
+    "index": 10,
+    "slug": "tomford-001",
+    "brand": "Rizzoli",
+    "category": "Books",
+    "name": "Tom Ford 001",
+    "price": "$135",
+    "staff_pick": false,
+    "imgSrc": "https://assets.curated.supply/rizzoli_tomford001.webp",
+    "url": "https://www.curated.supply/products/tomford-001"
+  },
+  {
+    "index": 11,
+    "slug": "dieter-rams-the-complete-works",
+    "brand": "Phaidon",
+    "category": "Books",
+    "name": "Dieter Rams: The Complete Works",
+    "price": "$59",
+    "staff_pick": false,
+    "imgSrc": "https://assets.curated.supply/Phaidon_Dieter%20Rams_%20The%20Complete%20Works.webp",
+    "url": "https://www.curated.supply/products/dieter-rams-the-complete-works"
+  },
+  {
+    "index": 12,
+    "slug": "virgil-abloh-nike-icons",
+    "brand": "Taschen",
+    "category": "Books",
+    "name": "Virgil Abloh. Nike. ICONS",
+    "price": "$59",
+    "staff_pick": true,
+    "imgSrc": "https://assets.curated.supply/Taschen_Virgil%20Abloh.%20Nike.%20ICONS.webp",
+    "url": "https://www.curated.supply/products/virgil-abloh-nike-icons"
+  },
+  {
+    "index": 13,
+    "slug": "icons-10295-porsche-911",
+    "brand": "Lego",
+    "category": "Home",
+    "name": "Icons 10295 Porsche 911",
+    "price": "$170",
+    "staff_pick": true,
+    "imgSrc": "https://assets.curated.supply/Lego%20_%20Icons%2010295%20Porsche%20911.webp",
+    "url": "https://www.curated.supply/products/icons-10295-porsche-911"
+  },
+  {
+    "index": 14,
+    "slug": "the-design-book",
+    "brand": "Phaidon",
+    "category": "Books",
+    "name": "The Design Book",
+    "price": "$25",
+    "staff_pick": false,
+    "imgSrc": "https://assets.curated.supply/Phaidon_The%20Design%20Book.webp",
+    "url": "https://www.curated.supply/products/the-design-book"
+  }
+];
+    const starSvg = `<svg width="16" height="16" viewBox="0 0 24 24" fill="#b99651" xmlns="http://www.w3.org/2000/svg"><path d="M12 2L14.9 8.6L22 9.3L16.6 14L18.2 21L12 17.3L5.8 21L7.4 14L2 9.3L9.1 8.6L12 2Z"/></svg>`;
+    const grid = document.getElementById("grid");
+    grid.innerHTML = items.map(item => `
+      <div class="card-wrap">
+        ${item.staff_pick ? `<div class="staff-badge">${starSvg}<span>Staff Pick</span></div>` : ""}
+        <a class="card-link" href="${item.url}" target="_blank" rel="noopener noreferrer">
+          <div class="media-box">
+            <img src="${item.imgSrc}" alt="${item.name}" loading="lazy" />
+          </div>
+        </a>
+        <div class="card-footer">
+          <div class="meta-col">
+            <div class="brand-cat">${item.brand} &middot; ${item.category}</div>
+            <div class="product-name">${item.name}</div>
+          </div>
+          <div class="price">${item.price}</div>
+        </div>
+      </div>
+    `).join("");
+  </script>
+</body>
+</html>

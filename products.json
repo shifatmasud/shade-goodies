@@ -1,0 +1,156 @@
+[
+  {
+    "index": 1,
+    "slug": "bullet-pen",
+    "brand": "Fisher Space Pen",
+    "category": "Workspace",
+    "name": "Bullet Pen",
+    "price": "$34",
+    "staff_pick": false,
+    "imgSrc": "https://assets.curated.supply/fisherspacepen_bullet.webp",
+    "url": "https://www.curated.supply/products/bullet-pen"
+  },
+  {
+    "index": 2,
+    "slug": "leather-mag-wallet",
+    "brand": "Nomad",
+    "category": "Carry",
+    "name": "Leather Mag Wallet",
+    "price": "$95",
+    "staff_pick": false,
+    "imgSrc": "https://assets.curated.supply/Nomad_Leather%20Mag%20Wallet.webp",
+    "url": "https://www.curated.supply/products/leather-mag-wallet"
+  },
+  {
+    "index": 3,
+    "slug": "kick-75",
+    "brand": "NuPhy",
+    "category": "Workspace",
+    "name": "Kick75",
+    "price": "$120",
+    "staff_pick": false,
+    "imgSrc": "https://assets.curated.supply/nuphy_kick75.webp",
+    "url": "https://www.curated.supply/products/kick-75"
+  },
+  {
+    "index": 4,
+    "slug": "iphoneduo",
+    "brand": "Apple",
+    "category": "Tech",
+    "name": "iPhone Duo",
+    "price": "$2,000",
+    "staff_pick": true,
+    "imgSrc": "https://assets.curated.supply/apple_iphoneduo.webp",
+    "url": "https://www.curated.supply/products/iphoneduo"
+  },
+  {
+    "index": 5,
+    "slug": "eclipse",
+    "brand": "Loop Earplugs",
+    "category": "Travel",
+    "name": "Eclipse Sleep Mask",
+    "price": "$50",
+    "staff_pick": false,
+    "imgSrc": "https://assets.curated.supply/loopearplugs_eclipse.webp",
+    "url": "https://www.curated.supply/products/eclipse"
+  },
+  {
+    "index": 6,
+    "slug": "sonictoothbrushpro",
+    "brand": "Wondersmile",
+    "category": "Personal",
+    "name": "Sonic Toothbrush Pro",
+    "price": "$75",
+    "staff_pick": false,
+    "imgSrc": "https://assets.curated.supply/wondersmile_sonictoothbrushpro.webp",
+    "url": "https://www.curated.supply/products/sonictoothbrushpro"
+  },
+  {
+    "index": 7,
+    "slug": "a6-memobottle",
+    "brand": "Memobottle",
+    "category": "Carry",
+    "name": "A6 Memobottle",
+    "price": "$31",
+    "staff_pick": false,
+    "imgSrc": "https://assets.curated.supply/memobottle_a6clear.webp",
+    "url": "https://www.curated.supply/products/a6-memobottle"
+  },
+  {
+    "index": 8,
+    "slug": "dualsense-wireless-controller",
+    "brand": "Playstation",
+    "category": "Tech",
+    "name": "DualSense Wireless Controller",
+    "price": "$70",
+    "staff_pick": false,
+    "imgSrc": "https://assets.curated.supply/playstation_dualsenseps5controller.webp",
+    "url": "https://www.curated.supply/products/dualsense-wireless-controller"
+  },
+  {
+    "index": 9,
+    "slug": "mini-plus-handheld-game-console",
+    "brand": "Miyoo",
+    "category": "Tech",
+    "name": "Mini Plus Handheld Game Console",
+    "price": "$55",
+    "staff_pick": false,
+    "imgSrc": "https://assets.curated.supply/miyoo_miniplus.webp",
+    "url": "https://www.curated.supply/products/mini-plus-handheld-game-console"
+  },
+  {
+    "index": 10,
+    "slug": "tomford-001",
+    "brand": "Rizzoli",
+    "category": "Books",
+    "name": "Tom Ford 001",
+    "price": "$135",
+    "staff_pick": false,
+    "imgSrc": "https://assets.curated.supply/rizzoli_tomford001.webp",
+    "url": "https://www.curated.supply/products/tomford-001"
+  },
+  {
+    "index": 11,
+    "slug": "dieter-rams-the-complete-works",
+    "brand": "Phaidon",
+    "category": "Books",
+    "name": "Dieter Rams: The Complete Works",
+    "price": "$59",
+    "staff_pick": false,
+    "imgSrc": "https://assets.curated.supply/Phaidon_Dieter%20Rams_%20The%20Complete%20Works.webp",
+    "url": "https://www.curated.supply/products/dieter-rams-the-complete-works"
+  },
+  {
+    "index": 12,
+    "slug": "virgil-abloh-nike-icons",
+    "brand": "Taschen",
+    "category": "Books",
+    "name": "Virgil Abloh. Nike. ICONS",
+    "price": "$59",
+    "staff_pick": true,
+    "imgSrc": "https://assets.curated.supply/Taschen_Virgil%20Abloh.%20Nike.%20ICONS.webp",
+    "url": "https://www.curated.supply/products/virgil-abloh-nike-icons"
+  },
+  {
+    "index": 13,
+    "slug": "icons-10295-porsche-911",
+    "brand": "Lego",
+    "category": "Home",
+    "name": "Icons 10295 Porsche 911",
+    "price": "$170",
+    "staff_pick": true,
+    "imgSrc": "https://assets.curated.supply/Lego%20_%20Icons%2010295%20Porsche%20911.webp",
+    "url": "https://www.curated.supply/products/icons-10295-porsche-911"
+  },
+  {
+    "index": 14,
+    "slug": "the-design-book",
+    "brand": "Phaidon",
+    "category": "Books",
+    "name": "The Design Book",
+    "price": "$25",
+    "staff_pick": false,
+    "imgSrc": "https://assets.curated.supply/Phaidon_The%20Design%20Book.webp",
+    "url": "https://www.curated.supply/products/the-design-book"
+  }
+]
