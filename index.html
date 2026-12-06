@@ -13,13 +13,15 @@
     --gray: #737373;
     --star: #b99651;
     --radius: 16px;
+    --space: 24px;
+    --gap: 24px;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body {
     font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
     background: var(--bg);
     color: var(--ink);
-    padding: 32px 20px 56px;
+    padding: var(--space);
     -webkit-font-smoothing: antialiased;
   }
   .container {
@@ -27,23 +29,18 @@
     margin: 0 auto;
   }
   .header {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    gap: 16px;
-    margin-bottom: 24px;
-    padding-bottom: 16px;
-    border-bottom: 1px solid rgba(20, 20, 20, 0.08);
+    margin-bottom: var(--space);
   }
   .header h1 {
     font-size: 18px;
+    line-height: 24px;
     font-weight: 600;
     letter-spacing: -0.015em;
   }
   .grid {
     display: grid;
     grid-template-columns: repeat(1, minmax(0, 1fr));
-    gap: 16px;
+    gap: var(--gap);
   }
   @media (min-width: 600px) {
     .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -62,6 +59,8 @@
     overflow: hidden;
     display: flex;
     flex-direction: column;
+    padding: var(--space);
+    gap: 16px;
   }
   .card-link {
     display: flex;
@@ -70,19 +69,18 @@
     width: 100%;
     text-decoration: none;
     color: inherit;
-    padding: 24px 16px 8px;
     overflow: hidden;
   }
   .staff-badge {
     position: absolute;
-    left: 16px;
-    top: 16px;
+    left: var(--space);
+    top: var(--space);
     z-index: 2;
     display: inline-flex;
     align-items: center;
-    gap: 4px;
+    gap: 6px;
     font-size: 13px;
-    line-height: 1.2;
+    line-height: 16px;
     color: var(--star);
     font-weight: 400;
   }
@@ -107,9 +105,7 @@
     transform: scale(1.025);
   }
   .card-footer {
-    height: 60px;
     width: 100%;
-    padding: 0 16px 16px;
     display: flex;
     align-items: flex-end;
     justify-content: space-between;
@@ -120,7 +116,7 @@
     flex: 1;
     display: flex;
     flex-direction: column;
-    gap: 3px;
+    gap: 4px;
   }
   .brand-cat {
     font-size: 13px;
