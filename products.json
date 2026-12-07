@@ -133,6 +133,17 @@
   },
   {
     "index": 13,
+    "slug": "the-making-of-prince-of-persia",
+    "brand": "Stripe Press",
+    "category": "Books",
+    "name": "The Making of Prince of Persia",
+    "price": "$23",
+    "staff_pick": false,
+    "imgSrc": "https://assets.curated.supply/Stripe%20Press_The%20Making%20of%20Prince%20of%20Persia.webp",
+    "url": "https://www.curated.supply/products/the-making-of-prince-of-persia"
+  },
+  {
+    "index": 14,
     "slug": "icons-10295-porsche-911",
     "brand": "Lego",
     "category": "Home",
@@ -143,7 +154,7 @@
     "url": "https://www.curated.supply/products/icons-10295-porsche-911"
   },
   {
-    "index": 14,
+    "index": 15,
     "slug": "the-design-book",
     "brand": "Phaidon",
     "category": "Books",
